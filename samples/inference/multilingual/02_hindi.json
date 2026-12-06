@@ -1,0 +1,7 @@
+{
+  "sample_id": "495f73af7eef822c5e4410355bfd850ed1d5192956e11b99ea721328b8160d59",
+  "language": "Hindi",
+  "prompt": "A dark, textured background showcases a dense, diagonal arrangement of stacked tires. The tires are predominantly black, with varying patterns of tread visible, from deep grooves to more intricate block designs. The lighting appears to be focused on the upper right portion of the image, creating highlights on the rubber surfaces and casting shadows that emphasize the depth and volume of the stacked tires. In the upper right quadrant, white Hindi text reads \"आपको,\" which translates to \"to you.\" The overall impression is one of abundance and industrial material.",
+  "image_path": "samples/inference/multilingual/02_hindi_gt.jpg",
+  "prediction_path": "samples/inference/multilingual/02_hindi_prediction.png"
+}

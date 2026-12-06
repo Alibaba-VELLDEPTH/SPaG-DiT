@@ -1,0 +1,27 @@
+# Python & OS artifacts
+__pycache__/
+*.py[cod]
+.DS_Store
+*~
+
+# Runtime outputs & logs
+outputs/
+logs/
+*.log
+*.part
+
+# Credentials & secrets
+.env*
+*.pem
+*.key
+credentials*
+
+# Local environment overrides
+local.env
+*.local.env
+*.local.sh
+local/
+
+# Model weights & evaluation dataset (hosted separately on Hugging Face)
+/checkpoint
+/test_set

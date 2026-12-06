@@ -1,0 +1,7 @@
+{
+  "sample_id": "755bded98d615c89dd8366449cef2edf593c82fd4ff5fa623a3ec1434caf3b45",
+  "language": "Hindi",
+  "prompt": "The image showcases a well-dressed mannequin from the chest up, featuring a brown suit jacket over a white and blue checkered dress shirt and a vibrant royal blue knitted tie. The background is a dark, textured fabric that fades into shadow, creating a dramatic spotlight effect on the attire. On the lower left side of the jacket, a Hindi text \"कल%\" in a bright, almost luminous green color is affixed. The suit jacket appears to be made of a soft, matte material, possibly wool or a blend, with a subtle texture. The shirt fabric is crisp, and the tie has a distinct knitted texture, adding visual interest. The lighting is dim, with a focused light source highlighting the central figure and leaving the periphery in deep shadow, emphasizing the details of the clothing.",
+  "image_path": "samples/inference/multilingual/01_hindi_gt.jpg",
+  "prediction_path": "samples/inference/multilingual/01_hindi_prediction.png"
+}

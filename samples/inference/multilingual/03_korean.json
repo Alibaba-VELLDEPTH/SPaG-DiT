@@ -1,0 +1,7 @@
+{
+  "sample_id": "fc0897ce11f128d6594c05fe344152a3d5bfeceac7ed2c53a09bc85977cb3bce",
+  "language": "Korean",
+  "prompt": "In the center right of the image, the Korean text \"포인트\" is illuminated by soft, diffused lighting. The text appears to be glowing or projected onto a backdrop of lush green foliage and gnarled tree branches, some of which are covered in moss, suggesting a natural, forest environment. To the left, the rough, textured bark of a large tree trunk occupies a significant portion of the frame, contrasting with the smoother appearance of the leaves and the text. The overall lighting is subdued, creating a slightly mysterious atmosphere within the dense woodland.",
+  "image_path": "samples/inference/multilingual/03_korean_gt.jpg",
+  "prediction_path": "samples/inference/multilingual/03_korean_prediction.png"
+}

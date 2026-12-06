@@ -1,0 +1,29 @@
+# Training and inference dependencies for SpaG-DiT
+torch==2.5.1
+torchvision==0.20.1
+numpy==1.26.4
+diffusers>=0.35.0
+transformers>=4.55.0
+accelerate==1.10.1
+peft==0.17.1
+safetensors
+einops
+matplotlib
+pandas
+qwen-vl-utils
+sentencepiece
+protobuf
+opencv-python-headless<4.12
+cloudpickle
+fvcore
+iopath<0.1.10
+omegaconf<2.4
+hydra-core
+yacs
+termcolor
+tabulate
+scipy
+psutil
+tiktoken
+# Install detectron2 separately after torch is installed:
+# python -m pip install --no-build-isolation 'git+https://github.com/facebookresearch/detectron2.git'

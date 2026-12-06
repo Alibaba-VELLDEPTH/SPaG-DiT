@@ -1,0 +1,43 @@
+{
+  "data_list": [
+    {
+      "sample_id": "730748a2e853a2d3e1143a86d9e4c2356422389e1d059ce62a57e2b6a21e3f72",
+      "language": "Arabic",
+      "prompt": "In the upper portion of the image, white Arabic text, \"السعر\" meaning \"the price\", is displayed prominently on a reddish-brown wall. Below this, two light wooden shelves hold decorative items and a television. To the right of the television, another piece of white Arabic text, \"خيمة\" meaning \"tent\", is visible. A sleek, modern entertainment center with light wood cabinets spans the width of the wall beneath the TV. On the far right, a tall green plant in a dark pot adds a touch of nature. In the foreground, a low, light-colored wooden coffee table features a dark, oval-shaped decorative bowl filled with various nuts and dried plant materials, creating a warm and inviting atmosphere within the elegantly furnished living room.",
+      "ocr_result": {
+        "boxes": [
+          [
+            492.0,
+            156.0,
+            485.0,
+            131.0,
+            532.0,
+            118.0,
+            539.0,
+            142.0
+          ],
+          [
+            385.0,
+            114.0,
+            373.0,
+            89.0,
+            442.0,
+            57.0,
+            453.0,
+            82.0
+          ]
+        ],
+        "texts": [
+          "خيمة",
+          "السعر"
+        ],
+        "language": "Arabic",
+        "info": {
+          "height": 388,
+          "width": 600
+        }
+      },
+      "image_path": "samples/train/multilingual/01_arabic.jpg"
+    }
+  ]
+}

@@ -1,0 +1,10 @@
+# Separate from Qwen: pyiqa 0.1.13 requires transformers 4.37.2.
+torch==2.5.1
+torchvision==0.20.1
+numpy==1.26.4
+pyiqa==0.1.13
+easyocr==1.7.2
+python-Levenshtein
+opencv-python-headless==4.10.0.84
+opencv-python==4.10.0.84
+opencv-contrib-python==4.10.0.84
