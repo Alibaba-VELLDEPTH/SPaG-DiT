@@ -28,6 +28,15 @@ Official code release for **SpaG-DiT: Enhancing Spatial Grounding for Diffusion 
 - **Base model**: Obtain [`Qwen/Qwen-Image`](https://huggingface.co/Qwen/Qwen-Image) separately and set `SPAG_QWEN_BASE` to its local path or Hugging Face model ID.
 - **LoRA checkpoint & 2,500-image multilingual evaluation set**: Coming soon on Hugging Face. Once available, place them at `checkpoint/model.safetensors` and `test_set/manifest.json`, or override via `SPAG_LORA_CKPT` and `SPAG_TEST_MANIFEST`.
 
+## Hardware Requirements
+
+| Task | Recommended GPU VRAM | Host RAM | Notes |
+|---|---|---|---|
+| **Inference** (`run_inference.sh`) | >= 80 GB | >= 64 GB | BF16, Qwen-Image + LoRA (rank 256), 50 steps |
+| **Training** (`train.sh`) | >= 120 GB (single-GPU) | >= 128 GB | `batch_size=1`, resolution 512, LoRA rank 256 (BF16). For 80 GB GPUs, enable gradient checkpointing for less VRAM. |
+
+- **Disk space**: ~55 GB for `Qwen/Qwen-Image`, ~7.2 GB for the LoRA checkpoint, and ~0.5 GB for the 2,500-image evaluation set.
+
 ## Environment Setup
 
 Tested with Python 3.10 and PyTorch 2.5.1.
